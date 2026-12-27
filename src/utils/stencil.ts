@@ -44,7 +44,7 @@ export function isPropOrState(cmp: ComponentInterface, property: PropertyKey): b
     }
     
     let hostRef: HostRef = getHostRef(cmp);
-    return !!hostRef.$cmpMeta$.$members$![property];
+    return !!hostRef.$cmpMeta$.$members$ && !!hostRef.$cmpMeta$.$members$[property];
 }
 
 /**
